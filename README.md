@@ -3,3 +3,5 @@
 Files created during courses from Udemy.com (With a Little Help from My Friends: Gemini and ChatGPT 😏)
 
 1. [The complete computer hardware class "Full Course"](https://www.udemy.com/course/the-complete-computer-hardware-class-full-course)
+
+2. [Write first assembly language program and run it on emulator](https://www.udemy.com/course/write-the-first-assembly-program-and-run-it-on-emulator)
