@@ -14,4 +14,12 @@ echo Hello world
 echo below is the CMD path
 echo %ComSpec%
 
+@echo off
+
+set statement1=This is first statement
+
+set statement2=This is second statement
+
+echo %statement1% %statement2% This is third statement
+
 pause
