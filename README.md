@@ -7,3 +7,5 @@ Files created during courses from Udemy.com (With a Little Help from My Friends:
 2. [Write first assembly language program and run it on emulator](https://www.udemy.com/course/write-the-first-assembly-program-and-run-it-on-emulator)
 
 3. [Basics of Batch Scripting](https://www.udemy.com/course/basics-of-batch-scripting)
+
+4. [Introduction to Quantum Computing](https://www.udemy.com/course/introduction-to-quantum-computing-a-practical-guide)
