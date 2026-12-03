@@ -28,4 +28,7 @@ set /A result=%Number1%+%Number2%
 
 echo Addition %result%
 
+@REM  Get help:
+help
+
 pause
