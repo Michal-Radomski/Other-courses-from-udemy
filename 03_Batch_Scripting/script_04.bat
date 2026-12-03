@@ -24,5 +24,4 @@ exit /B 0
     echo This is 3rd function
     call :function1
 
-
 pause
