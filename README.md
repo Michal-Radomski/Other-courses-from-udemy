@@ -10,4 +10,4 @@ Files created during courses from Udemy.com (With a Little Help from My Friends:
 
 4. [Introduction to Quantum Computing](https://www.udemy.com/course/introduction-to-quantum-computing-a-practical-guide)
 
-5. [Introduction to SAN and NAS Storage](https://www.udemy.com/course/introduction-to-quantum-computing-a-practical-guide)
+5. [Introduction to SAN and NAS Storage](https://www.udemy.com/course/storageintro)
