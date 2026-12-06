@@ -12,4 +12,4 @@ Files created during courses from Udemy.com (With a Little Help from My Friends:
 
 5. [Introduction to SAN and NAS Storage](https://www.udemy.com/course/storageintro)
 
-6. [A Practical Introduction to Cloud Computing](www.udemy.com/course/introduction-cloud-computing)
+6. [A Practical Introduction to Cloud Computing](https://www.udemy.com/course/introduction-cloud-computing)
