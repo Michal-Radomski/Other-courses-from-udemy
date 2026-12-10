@@ -15,3 +15,5 @@ Files created during courses from Udemy.com (With a Little Help from My Friends:
 6. [A Practical Introduction to Cloud Computing](https://www.udemy.com/course/introduction-cloud-computing)
 
 7. [Digital Audio Fundamentals](https://www.udemy.com/course/digital-audio-fundamentals)
+
+8. [How to Learn: Effective Approaches for Self-Guided Learning](https://www.udemy.com/course/how-to-learn-effective-approaches-for-self-guided-learning)
