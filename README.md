@@ -17,3 +17,5 @@ Files created during courses from Udemy.com (With a Little Help from My Friends:
 7. [Digital Audio Fundamentals](https://www.udemy.com/course/digital-audio-fundamentals)
 
 8. [How to Learn: Effective Approaches for Self-Guided Learning](https://www.udemy.com/course/how-to-learn-effective-approaches-for-self-guided-learning)
+
+9. [5G, 4G LTE, 3G, 2G; Mobile/Cellular Networks For Beginners](https://www.udemy.com/course/5g-4g-lte-3g-2g-mobile-cellular-networks-for-beginners)
