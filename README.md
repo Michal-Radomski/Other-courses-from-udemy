@@ -21,3 +21,5 @@ Files created during courses from Udemy.com (With a Little Help from My Friends:
 9. [5G, 4G LTE, 3G, 2G; Mobile/Cellular Networks For Beginners](https://www.udemy.com/course/5g-4g-lte-3g-2g-mobile-cellular-networks-for-beginners)
 
 10. [GNSS GPS IMU INS Sensors - for ADAS and Autonomous Vehicles](https://www.udemy.com/course/gnss-gps-imu-ins-sensors-for-adas-and-autonomous-vehicles)
+
+11. [Theory of Automata | Formal Language and Automata Theory](https://www.udemy.com/course/theory-of-automata-formal-language-and-automata-theory)
